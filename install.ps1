@@ -9,6 +9,13 @@ $out=[IO.File]::Create($zip)
 try{
  foreach($p in ($m.PSObject.Properties|Sort-Object Name)){
   $file=Join-Path $PSScriptRoot $p.Name
+  if(!(Test-Path -LiteralPath $file)){
+   if($p.Name -notmatch '^skills[.]0[0-9]{2}$'){throw 'Invalid filename'}
+   $file=Join-Path $tmp $p.Name
+   Write-Output "Downloading $($p.Name)"
+   $ProgressPreference='SilentlyContinue'
+   Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/8167d7f7089feb1139a1aa690fc110e1dd95aad2/$($p.Name)" -OutFile $file
+  }
   if((Get-FileHash -LiteralPath $file).Hash -ne $p.Value){throw "Hash mismatch $file"}
   $src=[IO.File]::OpenRead($file)
   try{$src.CopyTo($out)}finally{$src.Dispose()}

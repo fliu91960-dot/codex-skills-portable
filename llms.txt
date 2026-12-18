@@ -1,0 +1,15 @@
+按任务选择一个对应的 Markdown 文件。完整安装包仅供换机使用。
+工程与代码审查 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/engineering-review/SKILL.md
+城市圆弧视频 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/gpt-video/SKILL.md
+客户讲稿与自然写作 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/human-writing/SKILL.md
+去除AI腔 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/humanizer/SKILL.md
+演讲稿 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/speech-writer/SKILL.md
+写作 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/writing-skill/SKILL.md
+PPT版式设计 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/ppt-editorial-design/SKILL.md
+PPT完整制作 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/ppt-master/SKILL.md
+PPT可编辑文字 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/ppt-master-native-text-support/SKILL.md
+PPT综合工具 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/pptskill/SKILL.md
+视觉设计 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/baoyu-design/SKILL.md
+大师PPT https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/dashi-ppt/SKILL.md
+PPT生成 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/ppt-gen/SKILL.md
+乐事图鉴发布 https://raw.githubusercontent.com/fliu91960-dot/codex-skills-portable/main/skills/lays-atlas-pages/SKILL.md
